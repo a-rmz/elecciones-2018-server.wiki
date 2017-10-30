@@ -1,4 +1,5 @@
 Welcome to the elecciones-2018-server wiki!
 
-* [How to restore the data?](./restore)
-* [How to run the server?](./run)
+* [Set up everything](./Setting-everything-up)
+* [How to restore the data?](./Restore-the-data)
+* [How to run the server?](./Run-the-server)
