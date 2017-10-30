@@ -1,7 +1,8 @@
 # Database (RethinkDB)
 Install [RethinkDB](https://rethinkdb.com/docs/install/)
 
-[Download](https://download.rethinkdb.com/osx/rethinkdb-2.3.6.dmg) the disk image, run rethinkdb.pkg, and follow the installation instructions.
+### Mac users
+> [Download](https://download.rethinkdb.com/osx/rethinkdb-2.3.6.dmg) the disk image, run rethinkdb.pkg, and follow the installation instructions.
 
 Install the RethinkDB python driver to restore the backup
 
