@@ -1,3 +1,12 @@
+# Ruby
+This server is developed in Ruby, using the Rails framework.
+
+Every OS has different instructions to install [Ruby](https://www.ruby-lang.org/en/documentation/installation/).
+
+After installing Ruby, install also Bundler. [Bundler](https://bundler.io) provides a consistent environment for Ruby projects by tracking and installing the exact gems and versions that are needed.
+
+    $ gem install rails
+
 # Database (RethinkDB)
 Install [RethinkDB](https://rethinkdb.com/docs/install/)
 
